@@ -1,0 +1,30 @@
+name: book_explorer
+description: A modern book explorer app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # HTTP client para REST API
+  http: ^1.1.0
+  
+  # UI and utilities
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+  google_fonts: ^6.1.0
+  flutter_staggered_animations: ^1.1.0
+  url_launcher: ^6.2.4
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
